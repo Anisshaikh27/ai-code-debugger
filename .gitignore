@@ -1,0 +1,6 @@
+# ignore files in frontend directory    
+frontend/node_modules
+
+# ignore files in backend directory
+backend/venv
+backend/.env

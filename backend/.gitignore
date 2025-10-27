@@ -1,0 +1,10 @@
+# ignore environment variables
+.env
+
+# ignore node_modules
+/node_modules
+
+# ignore virtual environment and cache
+
+/venv
+/.cache

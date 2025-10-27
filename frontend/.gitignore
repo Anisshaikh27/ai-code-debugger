@@ -1,0 +1,5 @@
+/node_modules
+
+# ignore virtual environment and cache
+
+/venv
